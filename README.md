@@ -14,9 +14,13 @@ pip install -r requirements.txt
 
 ## Datasets
 
-We conduct experiments on the **CMU-MOSI** and **CMU-MOSEI** datasets.
+We conduct experiments on the **CMU-MOSI**, **CMU-MOSEI**, and **CH-SIMS** datasets.
 
-The datasets and preprocessing tools are available through the [CMU-Multimodal SDK](https://github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK).
+The CMU-MOSI and CMU-MOSEI datasets and preprocessing tools are available through the [CMU-Multimodal SDK](https://github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK).
+
+The CH-SIMS dataset is available on its [official website](https://thuiar.github.io/sims.github.io/chsims).
+
+The pre-trained [English BERT](https://huggingface.co/google-bert/bert-base-uncased) and [Chinese BERT](https://huggingface.co/google-bert/bert-base-chinese) models are available on Hugging Face.
 
 The preprocessed datasets and trained model weights are available [here](https://drive.google.com/drive/folders/1KeE1tZNS0LIM-E9bG144faSKmcjSAdFy?usp=drive_link).
 
